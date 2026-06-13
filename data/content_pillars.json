@@ -1,0 +1,44 @@
+{
+  "pillars": [
+    {
+      "name": "social media prompts for small business",
+      "formats": ["blog post", "prompt pack", "Pinterest pin", "email", "caption worksheet"]
+    },
+    {
+      "name": "handmade product ideas",
+      "formats": ["idea list", "case study", "product worksheet", "Pinterest board"]
+    },
+    {
+      "name": "small business branding",
+      "formats": ["framework article", "brand worksheet", "Canva checklist", "before-after example"]
+    },
+    {
+      "name": "content creation ideas for small businesses",
+      "formats": ["workflow article", "repurposing map", "content calendar", "lead magnet"]
+    },
+    {
+      "name": "Canva business ideas",
+      "formats": ["digital product guide", "prompt pack", "launch checklist", "product funnel"]
+    },
+    {
+      "name": "business name ideas",
+      "formats": ["naming prompt", "scoring table", "case study", "worksheet"]
+    },
+    {
+      "name": "product description prompts",
+      "formats": ["prompt article", "before-after edit", "Etsy example", "quality checklist"]
+    },
+    {
+      "name": "product photography ideas",
+      "formats": ["AI image prompt", "mistakes article", "tool comparison", "visual checklist"]
+    },
+    {
+      "name": "small business marketing ideas",
+      "formats": ["beginner guide", "Pinterest plan", "email sequence", "offer map"]
+    },
+    {
+      "name": "creative business ideas",
+      "formats": ["idea validation", "niche scorecard", "AI research workflow", "product ladder"]
+    }
+  ]
+}

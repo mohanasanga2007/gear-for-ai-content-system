@@ -1,0 +1,37 @@
+# License
+
+Copyright (c) 2026 Gear for AI
+
+This repository is published as a public portfolio and learning project.
+
+## Code
+
+The code in `tools/` and `tests/` may be used under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the software files in `tools/` and `tests/`, to deal in those software files
+without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of those
+software files, and to permit persons to whom the software files are furnished
+to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the software files.
+
+THE SOFTWARE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE FILES OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE FILES.
+
+## Brand, Strategy, and Content
+
+The Gear for AI name, brand positioning, strategy documentation, prompts,
+templates, case study, examples, and written content are shared for portfolio
+review and educational reference only.
+
+You may view and reference the structure of the system, but you may not copy,
+republish, or present the Gear for AI brand strategy, content, or positioning
+as your own without written permission.

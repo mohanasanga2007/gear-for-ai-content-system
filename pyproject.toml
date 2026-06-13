@@ -1,0 +1,13 @@
+[project]
+name = "gear-for-ai-content-system"
+version = "0.1.0"
+description = "A public research, content, and product system for Gear for AI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "LicenseRef-GearForAI-Portfolio" }
+authors = [
+  { name = "Gear for AI" }
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

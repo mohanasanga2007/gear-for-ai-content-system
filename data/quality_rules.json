@@ -1,0 +1,57 @@
+{
+  "banned_phrases": [
+    "in today's digital landscape",
+    "unlock the power of",
+    "dive into",
+    "game-changing",
+    "seamless",
+    "robust",
+    "leverage",
+    "elevate your brand",
+    "it is important to note",
+    "a testament to",
+    "pivotal",
+    "crucial",
+    "vital",
+    "this article will explore",
+    "guaranteed to rank",
+    "google loves this",
+    "revolutionary"
+  ],
+  "originality_markers": [
+    "tested",
+    "case study",
+    "research",
+    "pain point",
+    "cluster",
+    "before",
+    "after",
+    "framework",
+    "worksheet",
+    "checklist",
+    "prompt",
+    "example",
+    "mini audit",
+    "scorecard",
+    "comparison",
+    "what worked",
+    "what did not work"
+  ],
+  "cta_markers": [
+    "download",
+    "worksheet",
+    "checklist",
+    "try the prompt",
+    "save this",
+    "next step",
+    "read the next"
+  ],
+  "required_sections": [
+    "reader problem",
+    "search intent",
+    "keyword",
+    "unique angle",
+    "cta"
+  ],
+  "article_goal": "This article helps a creative small business owner make one clearer decision or create one useful thing with AI."
+}

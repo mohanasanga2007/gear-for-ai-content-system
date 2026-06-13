@@ -1,0 +1,39 @@
+{
+  "purpose": "Use AI agents for early-stage research, pattern finding, clustering, and brief preparation while keeping final editorial judgment human-led.",
+  "research_sources": [
+    "Reddit discussions",
+    "forum-style discussions",
+    "Google keyword research",
+    "Pinterest keyword research",
+    "audience questions",
+    "tool documentation when needed"
+  ],
+  "agent_strengths": [
+    "Find repeated audience problems",
+    "Group messy research into topic clusters",
+    "Suggest article angles",
+    "Map keywords and AI-style questions",
+    "Find lead magnet opportunities",
+    "Create reusable research banks"
+  ],
+  "agent_limits": [
+    "Do not treat it as the final writer",
+    "Do not let it work without constraints",
+    "Watch for polished but generic writing",
+    "Do not let it replace taste, credibility, or editorial judgment",
+    "Do not invent test results, audience quotes, or data"
+  ],
+  "workflow": [
+    "Choose one audience problem",
+    "Collect real questions and pain points",
+    "Group problems into clusters",
+    "Identify the audience language",
+    "Map keywords, Pinterest wording, and AI-style prompts",
+    "Choose a non-commodity angle",
+    "Create the article brief",
+    "Draft with strict structure",
+    "Run the humanizer workflow",
+    "Connect the content to visuals, pins, lead magnets, and products"
+  ],
+  "final_rule": "Use the agent for research and structure. Use human judgment for final writing and editing."
+}

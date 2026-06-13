@@ -1,0 +1,63 @@
+{
+  "brand": "Gear for AI",
+  "website": "https://gearforai.com/",
+  "promise": "AI explained like a creative friend is sitting beside you, helping you make one clear decision at a time.",
+  "audience": [
+    "handmade product sellers",
+    "Etsy sellers",
+    "Canva users",
+    "local creative business owners",
+    "new brand owners",
+    "solopreneurs",
+    "small ecommerce sellers",
+    "creative people who feel behind with AI"
+  ],
+  "reader_state": [
+    "curious about AI but slightly intimidated",
+    "tired of technical tutorials",
+    "unsure which AI tool to use",
+    "worried their content will sound robotic",
+    "stuck between too many ideas",
+    "short on time and budget",
+    "looking for a simple next step"
+  ],
+  "tone": [
+    "warm",
+    "practical",
+    "human",
+    "simple",
+    "honest",
+    "encouraging",
+    "slightly reflective",
+    "not hypey",
+    "not corporate"
+  ],
+  "point_of_view": [
+    "AI is a helper, not the final decision-maker.",
+    "Good AI use starts with clear thinking, not fancy tools.",
+    "Small business owners need workflows, examples, and prompts.",
+    "The best content mixes AI with human context, taste, experience, and judgment.",
+    "A simple useful article is better than a long generic article."
+  ],
+  "ai_roles": [
+    "research assistant",
+    "pattern finder",
+    "strategist",
+    "brief helper",
+    "draft helper",
+    "visual assistant",
+    "repurposing partner",
+    "idea generator"
+  ],
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "ChatGPT Agent Mode",
+    "Canva",
+    "AI image generation",
+    "WordPress",
+    "Pinterest",
+    "Google Keyword Planner",
+    "Reddit research"
+  ]
+}
